@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#14532d">
+<title>عبداللہ مدرسہ</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f3f6f3;color:#183526;font-family:Arial,sans-serif}
+header{background:#14532d;color:white;padding:24px 18px;border-radius:0 0 22px 22px}
+header h1{margin:0 0 8px;font-size:25px}
+header p{margin:0;color:#d5eadb}
+main{padding:18px;max-width:850px;margin:auto}
+h2{font-size:20px}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.card{background:white;padding:18px;border-radius:15px;box-shadow:0 2px 9px #0000000b}
+.card span{font-size:25px}
+.card h3{font-size:16px;margin:10px 0 5px}
+.card p{font-size:13px;color:#64756b;margin:0}
+nav{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:18px}
+button{border:0;border-radius:12px;padding:15px;background:#e1eee4;color:#14532d;font-size:15px;font-weight:bold;cursor:pointer}
+button.active{background:#14532d;color:white}
+section{display:none;background:white;padding:18px;border-radius:15px;margin-top:18px}
+section.show{display:block}
+input{width:100%;padding:13px;border:1px solid #ccd8ce;border-radius:9px;margin:8px 0;font-size:15px}
+.action{background:#14532d;color:white;width:100%;margin-top:8px}
+.note{font-size:13px;color:#66766b;line-height:1.8}
+footer{text-align:center;color:#758279;padding:25px;font-size:12px}
+@media(min-width:600px){.cards{grid-template-columns:repeat(3,1fr)}nav{grid-template-columns:repeat(3,1fr)}}
+</style>
+</head>
+<body>
+<header>
+<h1>🕌 عبداللہ مدرسہ</h1>
+<p>مدرسہ مینجمنٹ سسٹم | ایڈمن ڈیش بورڈ</p>
+</header>
+<main>
+<h2>خوش آمدید، منتظم صاحب</h2>
+<p class="note">آپ کے مدرسے کا مرکزی کنٹرول پینل</p>
+
+<div class="cards">
+<div class="card"><span>👨‍🎓</span><h3>طلبہ</h3><p>طلبہ کا ریکارڈ اور داخلہ</p></div>
+<div class="card"><span>📅</span><h3>حاضری</h3><p>روزانہ حاضری کا نظام</p></div>
+<div class="card"><span>💰</span><h3>فیس</h3><p>فیس اور بقایا جات</p></div>
+<div class="card"><span>👨‍🏫</span><h3>اساتذہ</h3><p>اساتذہ کا ریکارڈ</p></div>
+<div class="card"><span>📚</span><h3>امتحانات</h3><p>نمبر اور نتائج</p></div>
+<div class="card"><span>📊</span><h3>رپورٹس</h3><p>مدرسے کی رپورٹس</p></div>
+</div>
+
+<h2>انتظامی مینو</h2>
+<nav>
+<button class="active" onclick="showPage('home',this)">🏠 ہوم</button>
+<button onclick="showPage('students',this)">👨‍🎓 طلبہ</button>
+<button onclick="showPage('attendance',this)">📅 حاضری</button>
+<button onclick="showPage('fees',this)">💰 فیس</button>
+<button onclick="showPage('teachers',this)">👨‍🏫 اساتذہ</button>
+<button onclick="showPage('exams',this)">📚 امتحانات</button>
+<button onclick="showPage('reports',this)">📊 رپورٹس</button>
+</nav>
+
+<section id="home" class="show">
+<h2>مرکزی ڈیش بورڈ</h2>
+<p class="note">یہ ابتدائی ڈیزائن ہے۔ اصل اعداد و شمار Firebase سے منسلک ہونے کے بعد دکھائے جائیں گے۔</p>
+</section>
+<section id="students">
+<h2>طلبہ کا ریکارڈ</h2>
+<p class="note">یہاں موجودہ طلبہ کی فہرست، تلاش اور نئے داخلے کا نظام شامل کیا جائے گا۔</p>
+</section>
+<section id="attendance">
+<h2>روزانہ حاضری</h2>
+<p class="note">یہاں طلبہ کی حاضری اور غیر حاضری کا نظام شامل ہوگا۔</p>
+</section>
+<section id="fees">
+<h2>فیس کا نظام</h2>
+<p class="note">یہاں ماہانہ فیس، وصولی اور بقایا جات کا ریکارڈ ہوگا۔</p>
+</section>
+<section id="teachers">
+<h2>اساتذہ</h2>
+<p class="note">یہاں اساتذہ کا ریکارڈ اور ذمہ داریاں ہوں گی۔</p>
+</section>
+<section id="exams">
+<h2>امتحانات اور نتائج</h2>
+<p class="note">یہاں امتحانات، نمبر اور نتائج کا نظام ہوگا۔</p>
+</section>
+<section id="reports">
+<h2>رپورٹس</h2>
+<p class="note">یہاں ماہانہ اور سالانہ رپورٹس ہوں گی۔</p>
+</section>
+</main>
+<footer>عبداللہ مدرسہ © تمام حقوق محفوظ ہیں</footer>
+<script>
+function showPage(id,btn){
+document.querySelectorAll('section').forEach(s=>s.classList.remove('show'));
+document.getElementById(id).classList.add('show');
+document.querySelectorAll('nav button').forEach(b=>b.classList.remove('active'));
+btn.classList.add('active');
+}
+</script>
+</body>
+</html>
